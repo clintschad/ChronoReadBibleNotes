@@ -234,3 +234,11 @@ Saturday, November 28th, 2026
 * Yahweh executed judgment on the gods of Egypt. [v4] Does this mean the text assumes existence of other gods?
 * Aaron died 40 years after the Israelites left Egypt. He was 123 years old. [39]
 * Yahweh tells Moses to tell the people that if they do not drive everyone out of the Promised Land, then those people will be a thorn in their side. Yahweh also says that He will do to the Israelites as He thought to do the Canaanites, which I assume is drive them out. [v55]
+
+## Ch 34 - Boundaries for the Promised Land
+* Interesting names of places:
+    - Salt Sea = Dead Sea
+    - Great Sea = Mediterranean Sea
+    - Sea of Chinnereth = Sea of Galilee
+  
+![Boundaries of the Promised Land](https://static.esvmedia.org/media/esv-global-study-bible/images/big/map_04_07.jpg)
