@@ -236,9 +236,18 @@ Saturday, November 28th, 2026
 * Yahweh tells Moses to tell the people that if they do not drive everyone out of the Promised Land, then those people will be a thorn in their side. Yahweh also says that He will do to the Israelites as He thought to do the Canaanites, which I assume is drive them out. [v55]
 
 ## Ch 34 - Boundaries for the Promised Land
+Sunday, November 29th, 2026
 * Interesting names of places:
     - Salt Sea = Dead Sea
     - Great Sea = Mediterranean Sea
     - Sea of Chinnereth = Sea of Galilee
   
 ![Boundaries of the Promised Land](https://static.esvmedia.org/media/esv-global-study-bible/images/big/map_04_07.jpg)
+
+## Ch 35 - Levite and Refuge Cities
+Monday, November 30th, 2026
+* Cities of refuge - where someone accused of manslaughter (accidental killing) can flee to and be safe from the avenger (a special relative of the killed person) while awaiting judgment from the congregation. [v11-12]
+* If the person is _murdered_ with a tool or intent, the avenger is allowed to kill the murderer. [v21]
+* If the congregation determines it is manslaughter, the _manslayer_ can go to his (tribe's?) city of refuge. However, he must stay inside the city walls until the current high priest dies, after which he may return to his land. If the avenger catches the manslayer outside the refuge city while the current high priest (who was alive during the manslaughter) is alive, the avenger is allowed to kill the manslayer. [v22-28]
+* Multiple witnesses are necessary to convict someone of murder, the penalty of which is death and cannot be bought to keep the murderer alive. [v30-32]
+* Interestingly, the land receives emphasis, almost like a person. The land is not to be _polluted_ by bloodshed, for atonement cannot be made for murder other than by the murderer's blood. Else, the land will be defiled and Yahweh dwells in the land. [v33-34]
