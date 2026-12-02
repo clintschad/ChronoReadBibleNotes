@@ -251,3 +251,7 @@ Monday, November 30th, 2026
 * If the congregation determines it is manslaughter, the _manslayer_ can go to his (tribe's?) city of refuge. However, he must stay inside the city walls until the current high priest dies, after which he may return to his land. If the avenger catches the manslayer outside the refuge city while the current high priest (who was alive during the manslaughter) is alive, the avenger is allowed to kill the manslayer. [v22-28]
 * Multiple witnesses are necessary to convict someone of murder, the penalty of which is death and cannot be bought to keep the murderer alive. [v30-32]
 * Interestingly, the land receives emphasis, almost like a person. The land is not to be _polluted_ by bloodshed, for atonement cannot be made for murder other than by the murderer's blood. Else, the land will be defiled and Yahweh dwells in the land. [v33-34]
+
+## Ch 36 - Female Inheritance
+Wednesday, December 2nd, 2026
+* The daughters of Zelophodad (also appearing in ch 27) bring up the issue of their inheritance being transferred away from their tribe if they marry into another tribe. Moses tells them to marry someone within their tribe to keep the inheritance within their tribe.
