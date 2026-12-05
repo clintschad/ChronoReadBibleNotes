@@ -1,6 +1,21 @@
 # Deuteronomy
 
-## Ch 01 - Recap Pt 1
+## Ch 01 - Pre-Wilderness Wandering Recap
 Friday, December 4th, 2026
 * _sons of the Anakim_ - according to the ESV notes, their name appears in the _Egyptian Execration Texts_ of the second millennium BC. [v28]
 * Interestingly, and perhaps amusingly, Moses says that Yahweh was even angry with him due to what the Israelites had done. [v37]
+
+## Ch 02 - Wilderness Wandering Recap
+Saturday, December 5th, 2026
+* The Israelites had wandered from Kadesh-barnea to Zered Brook for 38 years. See map on page 214.
+* The Israelites were not harass, contend, or conquer the following lands:
+    - the land of _Esau_, _Edom_: Yahweh has given this land to Esau's descendants and refers to its people as Israel's "brothers". [v4-5]
+    - the land of _Lot_, _Moab_ or the land of _Ammon_: Yahweh has given this land to Lot's descendants (Genesis 20:37-38). [v9, 19]
+* Emim, Rephaim, and possibly the Zamzummim (as Zuzim) are mentioned in Genesis 14. To see a map of where these peoples used to live, see page 34. To see a map of where Edom, Moab, and Ammon are during the events of this chapter, see page 214.
+* My takeaway: the Rephaim (descendants of the Nephilim) were a powerful race of giants that used to occupy the general area around the early 2nd millenium BC. The Rephaim who occupied the area south east of the Dead Sea were called "Emim" and were conquered by the Moabites who were descendants of Lot. The Rephaim who occupied the area north east of the Dead Sea were called "Zamzummim" (and possibly Zuzim) and were conquered by the Ammonites, also descendants of Lot. I suspect the "Avvim" who occupied the area around Gaza may have also been Rephaim. They are conquered by the "Caphtorim", who also may Rephaim from either from Crete or Cyprus.
+* Definite Nephilim descendants: the Emim (conquered by Moab) and Zamzummim (possibly also called Zuzim) (conquered by Ammon).
+* Possible Nephilim descendants: Avvim in Gaza conquered by Caphtorim, possibly other Nephilim descendants from Caphtor (possibly Crete or Cyprus).
+* Verse 29 says the Edomites (who live in Seir) let Israel pass through, but Numbers chapter 20 says Edom initially refused passage. I suspect that later, certain Edomite parts, e.g. in Seir, allowed passage later. See page 214 for map of possible routes.
+* Hard pill to swallow: all people in all cities are killed, including women and children [v34].
+
+TODO: ADD MAPS FOR PREVIOUS CHAPTER
