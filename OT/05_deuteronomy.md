@@ -18,4 +18,6 @@ Saturday, December 5th, 2026
 * Verse 29 says the Edomites (who live in Seir) let Israel pass through, but Numbers chapter 20 says Edom initially refused passage. I suspect that later, certain Edomite parts, e.g. in Seir, allowed passage later. See page 214 for map of possible routes.
 * Hard pill to swallow: all people in all cities are killed, including women and children [v34].
 
-TODO: ADD MAPS FOR PREVIOUS CHAPTER
+TODO:
+ADD MAPS FOR PREVIOUS CHAPTER
+ADD LINKS TO IMPORTANT TOPICS
