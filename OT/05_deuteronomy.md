@@ -21,3 +21,9 @@ Saturday, December 5th, 2026
 TODO:
 ADD MAPS FOR PREVIOUS CHAPTER
 ADD LINKS TO IMPORTANT TOPICS
+
+## Ch 03 - King Og Defeated
+Monday, December 7th, 2026
+* Can probably assume all men, women, and children were killed when the Israelites conquered [Bashan](https://en.wikipedia.org/wiki/Bashan). [v3, 6]
+* [King Og](https://en.wikipedia.org/wiki/Og) of Bashan is the last of the [Rephaim](https://en.wikipedia.org/wiki/Rephaite). His bed was 13' long and 6' wide. [v11]
+* Moses asks Yahweh if he can go over the Jordan to see the Promised Land. Yahweh refuses Moses but allows him to see the land from atop [Mount Pisgah](https://en.wikipedia.org/wiki/Mount_Pisgah_(Bible)).
