@@ -27,3 +27,13 @@ Monday, December 7th, 2026
 * Can probably assume all men, women, and children were killed when the Israelites conquered [Bashan](https://en.wikipedia.org/wiki/Bashan). [v3, 6]
 * [King Og](https://en.wikipedia.org/wiki/Og) of Bashan is the last of the [Rephaim](https://en.wikipedia.org/wiki/Rephaite). His bed was 13' long and 6' wide. [v11]
 * Moses asks Yahweh if he can go over the Jordan to see the Promised Land. Yahweh refuses Moses but allows him to see the land from atop [Mount Pisgah](https://en.wikipedia.org/wiki/Mount_Pisgah_(Bible)).
+
+## Ch 04 - Israel Will Lose Its Land If They Turn From Yahweh
+Tuesday - Wednesday, December 8th - 9th, 2026
+* The Israelites are not to add or remove from Moses' commands. [v2] Sounds like Revelation 22:18-19.
+* Recount of Numbers Ch 25 where Yahweh sends a plague upon Israel to punish them for the men being seduced by the Moabite women and worshipping Baal. [v4]
+* The Israelites have heard Yahweh's voice but have not seen _his form_. This is why they're tempted to craft idols. [v12, 15-19]
+* Moses acknowledges that at least certain man-made idols do not see, hear, eat or smell. Does this mean he admits they are not real? [v28]
+* Moses says if the people do not follow Yahweh's commandments, that they will lose their land and be scattered. If they return to His waysh, He will remember the covenant He made to their ancestors. [v25-31]
+* Moses acknowledges that Yahweh created man. [v32]
+* Moses asks if there has been another god that has taken a people and had them overcome another greater people to make a nation out of it? And does their god speak to them out of fire? [v32-38]
