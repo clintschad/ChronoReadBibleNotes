@@ -37,3 +37,9 @@ Tuesday - Wednesday, December 8th - 9th, 2026
 * Moses says if the people do not follow Yahweh's commandments, that they will lose their land and be scattered. If they return to His waysh, He will remember the covenant He made to their ancestors. [v25-31]
 * Moses acknowledges that Yahweh created man. [v32]
 * Moses asks if there has been another god that has taken a people and had them overcome another greater people to make a nation out of it? And does their god speak to them out of fire? [v32-38]
+
+## Ch 05 - Recap of the Ten Commandments
+Friday, December 11th, 2026
+* Interesting that Moses points out that the Ten Commandments were a covenant that Yahweh made with them, not their forefathers. [v3]
+* Interesting recap of the people being afraid of the fire that Yahweh spoke from, so Moses went in to listen for them. [v5] Reference Ex 20:18-21.
+* Interesting way of saying to follow Yahweh's commands: "do not turn left or right but walk in the way Yahweh has commanded you." [v32-33]
