@@ -43,3 +43,10 @@ Friday, December 11th, 2026
 * Interesting that Moses points out that the Ten Commandments were a covenant that Yahweh made with them, not their forefathers. [v3]
 * Interesting recap of the people being afraid of the fire that Yahweh spoke from, so Moses went in to listen for them. [v5] Reference Ex 20:18-21.
 * Interesting way of saying to follow Yahweh's commands: "do not turn left or right but walk in the way Yahweh has commanded you." [v32-33]
+
+## Ch 06 - Reasons for Following Yahweh
+Saturday, December 12th, 2026
+* The [_Shema_](https://en.wikipedia.org/wiki/Shema) is verses 4-9.
+* Moses states that Yahweh is one elohim. Moses also states that they are to love Yahweh with all their heart, soul, and might. [v4-5]
+* Moses tells the people that Yahweh will give them a land (via conquering) where everything is already built up for them: cities, wells, vineyards, etc. Moses reminds them not to forget that Yahweh brought them out of slavery out of Egypt and not to follow the gods of the people around them. [v10-15]
+* Verse 16 refers back to Exodus Ch 17, where Moses first strikes the rock, and they call the place _Massah_ meaning _testing_.
