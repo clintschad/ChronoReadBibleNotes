@@ -50,3 +50,10 @@ Saturday, December 12th, 2026
 * Moses states that Yahweh is one elohim. Moses also states that they are to love Yahweh with all their heart, soul, and might. [v4-5]
 * Moses tells the people that Yahweh will give them a land (via conquering) where everything is already built up for them: cities, wells, vineyards, etc. Moses reminds them not to forget that Yahweh brought them out of slavery out of Egypt and not to follow the gods of the people around them. [v10-15]
 * Verse 16 refers back to Exodus Ch 17, where Moses first strikes the rock, and they call the place _Massah_ meaning _testing_.
+
+## Ch 07 - Moses Commands Israel to Completely Destroy Their Enemies
+Sunday, December 13th, 2026
+* Moses commands the people to completely destroy the people of the lands they will conquer, to not make covenants or intermarry with them, or worship their gods but instead destroy their idols. [Asherim](https://en.wikipedia.org/wiki/Asherah) (plural for Asherah) are specifically noted. [v2-5]
+* Interestingly, Moses reminds the people that Yahweh chose them not because they were a numerous and mighty people, but instead that He is keeping His promise to their forefathers. [v7-8]
+* Interesting note of using hornets to either flush out or destroy the enemies that hide. [v20]
+* Interesting note: the Israelites will slowly conquer the nations so the wild beasts don't multiply too much for them? [v22]
