@@ -57,3 +57,10 @@ Sunday, December 13th, 2026
 * Interestingly, Moses reminds the people that Yahweh chose them not because they were a numerous and mighty people, but instead that He is keeping His promise to their forefathers. [v7-8]
 * Interesting note of using hornets to either flush out or destroy the enemies that hide. [v20]
 * Interesting note: the Israelites will slowly conquer the nations so the wild beasts don't multiply too much for them? [v22]
+
+## Ch 08 - Moses Commands Israel to Not Forget Yahweh When Successful
+Monday, December 14th, 2026
+* "Man does not live by bread alone quote" from Jesus is here. [v3]
+* Moses mentions that the Promised Land has copper. [v10]
+* Moses warns the people when they are successful and doing well not to forget that their wealth comes from Yahweh. If they do forget and serve other gods, they will perish. [v11-20]
+
