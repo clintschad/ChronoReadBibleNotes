@@ -64,3 +64,7 @@ Monday, December 14th, 2026
 * Moses mentions that the Promised Land has copper. [v10]
 * Moses warns the people when they are successful and doing well not to forget that their wealth comes from Yahweh. If they do forget and serve other gods, they will perish. [v11-20]
 
+## Ch 09 - Moses Commands the People to Humble When They Are Successful
+* "Sons of the Anakim" are mentioned again. [v2] This must mean there are some more left aside from King Og, who in Ch 3 was said to be the last of the Rephaim.
+* Moses reminds the people that when the do conquer and take the lands, it's not because of their righteousness, but because of the wickedness of the previous nation and the promise Yahweh made to their forefathers. [v4-5]
+* Moses recounts the golden calf incident and Yahweh saying he would _blot out_ the people of Israel. What does this mean? This language is also used in Exodus 32:32-33.
