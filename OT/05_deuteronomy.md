@@ -69,3 +69,8 @@ Tuesday, December 15th, 2026
 * "Sons of the Anakim" are mentioned again. [v2] This must mean there are some more left aside from King Og, who in Ch 3 was said to be the last of the Rephaim.
 * Moses reminds the people that when the do conquer and take the lands, it's not because of their righteousness, but because of the wickedness of the previous nation and the promise Yahweh made to their forefathers. [v4-5]
 * Moses recounts the golden calf incident and Yahweh saying he would _blot out_ the people of Israel. What does this mean? This language is also used in Exodus 32:32-33.
+
+## Ch 10 - 2nd Set of 10 Commandments
+Thursday, December 17th, 2026
+* Here [v3, 5] Moses says he made the Ark of the Covenant, though Ex 37:1 states that Bezalel made it.
+* Moses states that Yahweh owns all of heaven and earth and all the peoples in, but especially the descendants of their forefathers. [v14-15, 17]
