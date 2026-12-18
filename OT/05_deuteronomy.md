@@ -74,3 +74,11 @@ Tuesday, December 15th, 2026
 Thursday, December 17th, 2026
 * Here [v3, 5] Moses says he made the Ark of the Covenant, though Ex 37:1 states that Bezalel made it.
 * Moses states that Yahweh owns all of heaven and earth and all the peoples in, but especially the descendants of their forefathers. [v14-15, 17]
+
+## Ch 11 - Love and Follow Yahweh
+Friday, December 18th, 2026
+* Recounts the incident where Dathan and Abiram defied Moses shortly after the spies came back and scared the people. [v6] See Numbers 16.
+* The people are commanded to love Yahweh. [v13]
+* Moses re-uses the same language with the Israelites instructing their children, e.g. _bind them as a sign on your hand, and as frontlets between your eyes_. [v18-20] Refer back to Deut 6:7-9.
+* Did the boundaries of the Promised Land expand? Goes from the Mediterranean Sea out to the Euphrates River. [v24]
+* Moses plans on giving them both a blessing and a curse: if they follow Yahweh and if they do not. The blessing will be made on [Mount Gerizim](https://en.wikipedia.org/wiki/Mount_Gerizim) and the curse on [Mount Ebal](https://en.wikipedia.org/wiki/Mount_Ebal).
