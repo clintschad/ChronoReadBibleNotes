@@ -82,3 +82,11 @@ Friday, December 18th, 2026
 * Moses re-uses the same language with the Israelites instructing their children, e.g. _bind them as a sign on your hand, and as frontlets between your eyes_. [v18-20] Refer back to Deut 6:7-9.
 * Did the boundaries of the Promised Land expand? Goes from the Mediterranean Sea out to the Euphrates River. [v24]
 * Moses plans on giving them both a blessing and a curse: if they follow Yahweh and if they do not. The blessing will be made on [Mount Gerizim](https://en.wikipedia.org/wiki/Mount_Gerizim) and the curse on [Mount Ebal](https://en.wikipedia.org/wiki/Mount_Ebal).
+* The _oak of Moreh_ is mentioned here, [v30] which is the first spot in the land of Canaan where Abram had stopped after leaving Haran and also the first place Yahweh told him his descendants would have. [Gen 12:6]
+
+## Ch 12 - Do Not Mix Yahweh Worship with Foreign Gods Worship
+Saturday, December 19th, 2026
+* Yahweh has given the land for the Israelites to possess all the days they live on the earth. [v1]
+* Strange verses about "everyone doing right in his own eyes". [v8-9]
+* Moses carefully instructs not to sacrifice to Yahweh in the same place [v11] or in the same way [v30-31] the previous people worshipped their gods. Verses 30-31 read in a amusing way.
+* Moses reiterates that they are not to consume blood when eating meat and that gazelle and deer are okay to eat. [v15-16, 22-24]
