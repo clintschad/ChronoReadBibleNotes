@@ -90,3 +90,9 @@ Saturday, December 19th, 2026
 * Strange verses about "everyone doing right in his own eyes". [v8-9]
 * Moses carefully instructs not to sacrifice to Yahweh in the same place [v11] or in the same way [v30-31] the previous people worshipped their gods. Verses 30-31 read in a amusing way.
 * Moses reiterates that they are not to consume blood when eating meat and that gazelle and deer are okay to eat. [v15-16, 22-24]
+
+ADD CH 13 (Sunday Dec 20)
+
+## Ch 14 -
+Monday, December 21st, 2026
+* 
