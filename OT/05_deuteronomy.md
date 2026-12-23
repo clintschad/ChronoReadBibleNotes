@@ -91,8 +91,18 @@ Saturday, December 19th, 2026
 * Moses carefully instructs not to sacrifice to Yahweh in the same place [v11] or in the same way [v30-31] the previous people worshipped their gods. Verses 30-31 read in a amusing way.
 * Moses reiterates that they are not to consume blood when eating meat and that gazelle and deer are okay to eat. [v15-16, 22-24]
 
-ADD CH 13 (Sunday Dec 20)
+## Ch 13 - When Others Worship Other Gods
+Sunday, December 20th, 2026
+* If anyone, even a close friend of family member, entices one to worship other gods, they are to be killed. [v9-10]
+* If an entire city is following other gods, its people and cattle are to be killed. All its spoils are to be placed in the town square and the whole city is to be burned down. This is a burnt offering to Yahweh. The city is not to be rebuilt and nothing from the city is to be taken since it is Yahweh's.
 
-## Ch 14 -
+## Ch 14 - Dietary Restrictions
 Monday, December 21st, 2026
-* 
+* Animals that had died naturally are not to be eaten by the Israelites, though they can be given to the sojourner or foreigner among them for eating. [v21]
+
+## Ch 15 - Debts
+Wednesday, December 23rd, 2026
+* Debts from an Israelite to another are to be forgiven every 7 years. Not necessary to foreigners. [v1-3]
+* Is there a contradiction between verse 4 and verse 11?
+* Moses commands charity. [v11]
+* Like debts, servants are to be let go after 6 years (in the seventh year). When let go, they are to be given livestock and crops. However, if they choose to stay, an awl is to be driven through their ear to make them a servant forever. [v12-18]
