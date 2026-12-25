@@ -106,3 +106,9 @@ Wednesday, December 23rd, 2026
 * Is there a contradiction between verse 4 and verse 11?
 * Moses commands charity. [v11]
 * Like debts, servants are to be let go after 6 years (in the seventh year). When let go, they are to be given livestock and crops. However, if they choose to stay, an awl is to be driven through their ear to make them a servant forever. [v12-18]
+
+## Ch 16 - Feasts, Officials, and Worship
+Friday, December 25th, 2026
+* _At the place Yahweh will choose_ [v2, 6-7] In this chapter, and in previous chapters, Moses mentions the future temple that the Israelites will build for Yahweh.
+* Appointed judges and officers are to be just, not accepting bribes or showing partiality. [v18-20]
+* Asherah trees and (generic?) pillars are not to be placed next to the altar of Yahweh. [v21-22]
