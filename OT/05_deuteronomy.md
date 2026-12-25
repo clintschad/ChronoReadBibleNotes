@@ -113,7 +113,7 @@ Friday, December 25th, 2026
 * Appointed judges and officers are to be just, not accepting bribes or showing partiality. [v18-20]
 * Asherah trees and (generic?) pillars are not to be placed next to the altar of Yahweh. [v21-22]
 
-## Ch 17 - Feasts, Officials, and Worship
+## Ch 17 - Worship, Judgments by Officials, and Laws About Kings
 Friday, December 25th, 2026
 * Sacrificing to Yahweh a sheep or ox with a blemish is an _abomination_ to Him. [v1]
 * If at least two witnesses can prove a fellow Israelite is serving other gods, the guilty person is to be stoned, where the first stones are thrown by the witnesses and the rest by the people. [v2-7]
