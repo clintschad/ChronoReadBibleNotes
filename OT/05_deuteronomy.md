@@ -112,3 +112,11 @@ Friday, December 25th, 2026
 * _At the place Yahweh will choose_ [v2, 6-7] In this chapter, and in previous chapters, Moses mentions the future temple that the Israelites will build for Yahweh.
 * Appointed judges and officers are to be just, not accepting bribes or showing partiality. [v18-20]
 * Asherah trees and (generic?) pillars are not to be placed next to the altar of Yahweh. [v21-22]
+
+## Ch 17 - Feasts, Officials, and Worship
+Friday, December 25th, 2026
+* Sacrificing to Yahweh a sheep or ox with a blemish is an _abomination_ to Him. [v1]
+* If at least two witnesses can prove a fellow Israelite is serving other gods, the guilty person is to be stoned, where the first stones are thrown by the witnesses and the rest by the people. [v2-7]
+* Moses says the Israelites can have a king, but it must be a fellow Israelite chosen by Yahweh. He cannot acquire many horses, gold/silver, or wives for himself. Interestingly, Moses says that the king should not go back to Egypt to buy more horses since Yahweh says the people should not head back that way again. [v14-17]
+* The king is also to write a copy of "this" law (all Moses' sayings?) and to read it the rest of his life that he may not exalt himself over his fellow Israelites. [v18-20]
+
