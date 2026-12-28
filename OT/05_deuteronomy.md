@@ -120,3 +120,9 @@ Friday, December 25th, 2026
 * Moses says the Israelites can have a king, but it must be a fellow Israelite chosen by Yahweh. He cannot acquire many horses, gold/silver, or wives for himself. Interestingly, Moses says that the king should not go back to Egypt to buy more horses since Yahweh says the people should not head back that way again. [v14-17]
 * The king is also to write a copy of "this" law (all Moses' sayings?) and to read it the rest of his life that he may not exalt himself over his fellow Israelites. [v18-20]
 
+## Ch 18 - Provisions for Priests, Abominable Practices, and Prophets
+Monday, December 28th, 2026
+* Anyone offering an ox or sheep as a sacrifice is to give the priest the shoulder, cheeks, and stomach. [v3]
+* If a Levite is ministering in any town Israel, his share of food is the same as others .[v6-8]
+* Abominations to Yahweh are human burnt offerings, divination, fortune telling, reading omens, sorcery, charming, mediums, necromancy, and inquiring of the dead. [v9-14]
+* If a prophet pretends to speak in Yahweh's name, he is to be killed. [v20] It can be determined if they are a true prophet of Yahweh if their words become true. [v21-22]
