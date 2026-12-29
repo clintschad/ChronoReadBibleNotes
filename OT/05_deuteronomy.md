@@ -126,3 +126,9 @@ Monday, December 28th, 2026
 * If a Levite is ministering in any town Israel, his share of food is the same as others .[v6-8]
 * Abominations to Yahweh are human burnt offerings, divination, fortune telling, reading omens, sorcery, charming, mediums, necromancy, and inquiring of the dead. [v9-14]
 * If a prophet pretends to speak in Yahweh's name, he is to be killed. [v20] It can be determined if they are a true prophet of Yahweh if their words become true. [v21-22]
+
+## Ch 19 - Cities of Refuge and Witnesses
+Tuesday, December 29th, 2026
+* After conquering those in the Promised Land, the Israelites will take over their existing cities and houses. [v1]
+* "Eye for eye" saying here. [v21]
+
