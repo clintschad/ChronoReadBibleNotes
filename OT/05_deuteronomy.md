@@ -132,3 +132,14 @@ Tuesday, December 29th, 2026
 * After conquering those in the Promised Land, the Israelites will take over their existing cities and houses. [v1]
 * "Eye for eye" saying here. [v21]
 
+## Ch 20 - Laws of Warfare
+Wednesday, December 30th, 2026
+* Right before battle, when the Israelites are getting organized, soldiers in the following circumstances are allowed to return back home: [v5-9]
+    - built a new house but hasn't dedicated it yet (What does that mean? Not lived in?)
+    - planted a new vineyard but hasn't eaten fruit from it yet
+    - newly married but hasn't been with new wife
+    - is deathly afraid and fearful
+* Cities that are "far away" (What does this mean? Not in the Promised Land?) can be offered to surrender. If they do, its inhabitants are be taken into forced labor to serve the Israelites. If they don't, all males are to be killed, and everything else it to be taken as plunder. [v10-14]
+* Cities in the Promised Land, i.e. of the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites, are to be completely destroyed so the Israelites do not learn the pagan ways of their worship. [v16-18]
+* When besieging a city, the Israelites are not to cut fruit trees down but only non-fruit trees. [v19-20]
+  
