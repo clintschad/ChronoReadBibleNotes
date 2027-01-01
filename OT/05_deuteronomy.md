@@ -143,3 +143,10 @@ Wednesday, December 30th, 2026
 * Cities in the Promised Land, i.e. of the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites, are to be completely destroyed so the Israelites do not learn the pagan ways of their worship. [v16-18]
 * When besieging a city, the Israelites are not to cut fruit trees down but only non-fruit trees. [v19-20]
   
+## Ch 21 - Murder, Firstborn Inheritance, Rebel Son, Hanging
+Friday, January 1st, 2027
+* For unsolved murders, the elders of the closest city are to take a heifer (female cow that hasn't had a calf) that hasn't been worked or pulled a yoke and bring it down into a nearby valley with running water and break its neck there. The priests are to go there as well. The elders must then wash their hands over the heifer and declare to Yahweh that they didn't kill the person or see how they died and ask Yahweh for atonement. [v1-9]
+* A man may have two wives. [v15]
+* If a man has two wives and his eldest is from the wife he doesn't love, he must give the firstborn inheritance to the eldest son with the wife he doesn't love; he can't move the inheritance to the eldest son of the wife he does love. [v15-17]
+* A stubborn and rebellious son that's an adult is to be stoned. [v18-21]
+* If someone is hung for a crime, they must be taken down and buried that day, for a hung man is cursed by Elohim. [v22-23]
