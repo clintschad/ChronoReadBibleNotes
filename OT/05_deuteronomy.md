@@ -150,3 +150,19 @@ Friday, January 1st, 2027
 * If a man has two wives and his eldest is from the wife he doesn't love, he must give the firstborn inheritance to the eldest son with the wife he doesn't love; he can't move the inheritance to the eldest son of the wife he does love. [v15-17]
 * A stubborn and rebellious son that's an adult is to be stoned. [v18-21]
 * If someone is hung for a crime, they must be taken down and buried that day, for a hung man is cursed by Elohim. [v22-23]
+
+## Ch 22 - Various Laws Pt 1
+Saturday, January 2nd, 2027
+* Cross dressing is considered an abomination to Yahweh. [v5]
+* The eggs or young of a bird nest can be found, but the mother must be let go. [v6-7]
+
+## Ch 23 - Various Laws Pt 2
+Saturday, January 2nd, 2027
+* Anyone without testicles or with crushed testicles cannot enter the assembly of Yahweh. [v1]
+* No one of a "forbidden union" can enter the assembly. [v2] What are examples of this forbidden union?
+* No Ammonite may enter the assembly. [v3]
+* Edomites and Egyptians must be respected. [v7]
+* Israelites are to poop outside camp in a hole and cover it up since Yahweh walks in the midst of their camp. [v12-14]
+* If a slave escapes to someone, they shall not return the slave to their original owner, but the slave must choose to work in one of the nearby towns. [v15-16]
+* Prostitution payments shall not be used in payment of a vow in the house of Yahweh. [v18]
+* Interest can be charged of a foreigner but not of a "brother". Does "brother" mean actual sibling or any fellow Israelite? [v19-20]
